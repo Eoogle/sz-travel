@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<!-- ===== HEAD ===== -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>上海 → 深圳 旅行攻略 · 2026.07.10-12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        background:'#FFFFFF', foreground:'#0F2436', muted:'#6B7B8C',
+        card:'#F5F9FC', primary:'#1E88E5', accent:'#2ECEA7',
+        coral:'#FF7A59', sun:'#FFC857', border:'#E3ECF3'
+      },
+      fontFamily: {
+        sans:['"Noto Sans SC"','PingFang SC','system-ui','sans-serif'],
+        mono:['"JetBrains Mono"','ui-monospace','monospace']
+      }
+    }
+  }
+}
+</script>
+</head>
+<body class="bg-background text-foreground font-sans overflow-x-hidden">
+
+<!-- ===== HTML ===== -->
+<!-- FILE:index.html -->
+<div class="mx-auto" style="max-width:1440px">
+
+  <!-- HERO -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0">
+      <img id="heroImg" alt="深圳天际线" class="w-full h-full object-cover" />
+      <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(15,36,54,.35) 0%,rgba(15,36,54,.55) 60%,rgba(15,36,54,.85) 100%)"></div>
+    </div>
+    <div class="relative px-6 md:px-12 pt-10 pb-20 md:pt-14 md:pb-28 text-white" style="min-height:clamp(440px,68vh,640px);display:flex;flex-direction:column;justify-content:space-between">
+      <nav class="flex items-center justify-between text-sm md:text-base">
+        <div class="flex items-center gap-2 font-bold tracking-wide">
+          <i data-lucide="plane" class="w-5 h-5"></i>
+          <span>SHA · SZX</span>
+        </div>
+        <div class="hidden md:flex items-center gap-6 opacity-90">
+          <a href="#flight" class="hover:text-accent">机票</a>
+          <a href="#eat" class="hover:text-accent">美食</a>
+          <a href="#hike" class="hover:text-accent">山海</a>
+          <a href="#fun" class="hover:text-accent">娱乐</a>
+          <a href="#stay" class="hover:text-accent">住宿</a>
+        </div>
+      </nav>
+      <div class="reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur text-xs md:text-sm mb-5">
+          <span class="w-2 h-2 rounded-full bg-accent"></span>
+          2026 · 07.10 – 07.12 · 3 Days
+        </div>
+        <h1 class="font-black leading-[0.95] tracking-tight" style="font-size:clamp(44px,8vw,104px)">
+          上海 <span class="inline-block mx-2 md:mx-3 text-accent">→</span> 深圳
+        </h1>
+        <p class="mt-4 md:mt-6 max-w-2xl text-lg md:text-2xl text-white/85 leading-relaxed">
+          一份关于山、海、城与味蕾的周末计划。<br class="hidden md:block"/>
+          从外滩飞往大鹏湾，48 小时拥抱南方的盛夏。
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3 md:gap-4">
+          <div class="px-4 py-3 rounded-2xl bg-white/15 backdrop-blur">
+            <div class="text-xs text-white/70">往返机票</div>
+            <div class="text-2xl md:text-3xl font-bold">¥1800</div>
+          </div>
+          <div class="px-4 py-3 rounded-2xl bg-white/15 backdrop-blur">
+            <div class="text-xs text-white/70">行程</div>
+            <div class="text-2xl md:text-3xl font-bold">3 天 2 晚</div>
+          </div>
+          <div class="px-4 py-3 rounded-2xl bg-white/15 backdrop-blur">
+            <div class="text-xs text-white/70">主题</div>
+            <div class="text-2xl md:text-3xl font-bold">山 · 海 · 食</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- TRIP TIMELINE -->
+  <section class="px-6 md:px-12 py-14 md:py-20 reveal">
+    <div class="grid md:grid-cols-3 gap-5 md:gap-6">
+      <div class="rounded-3xl bg-card p-6 md:p-7 border border-border">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-10 h-10 rounded-full bg-primary text-white font-bold flex items-center justify-center">1</div>
+          <div class="text-muted text-sm">07.10 · 周五</div>
+        </div>
+        <div class="text-2xl md:text-3xl font-bold mb-1">夜航抵深</div>
+        <div class="text-muted leading-relaxed">下班后从浦东出发，午夜抵达宝安，办理入住。</div>
+      </div>
+      <div class="rounded-3xl bg-primary text-white p-6 md:p-7">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-10 h-10 rounded-full bg-white text-primary font-bold flex items-center justify-center">2</div>
+          <div class="text-white/80 text-sm">07.11 · 周六</div>
+        </div>
+        <div class="text-2xl md:text-3xl font-bold mb-1">山海 + 夜娱</div>
+        <div class="text-white/85 leading-relaxed">白天三选一徒步，晚间演唱会 / 脱口秀 / 电影。</div>
+      </div>
+      <div class="rounded-3xl bg-card p-6 md:p-7 border border-border">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-10 h-10 rounded-full bg-coral text-white font-bold flex items-center justify-center">3</div>
+          <div class="text-muted text-sm">07.12 · 周日</div>
+        </div>
+        <div class="text-2xl md:text-3xl font-bold mb-1">悠闲返沪</div>
+        <div class="text-muted leading-relaxed">上午吃点好的，下午到机场，晚航回上海。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLIGHT -->
+  <section id="flight" class="px-6 md:px-12 py-14 md:py-20 reveal">
+    <div class="flex items-end justify-between flex-wrap gap-4 mb-8 md:mb-10">
+      <div>
+        <div class="text-coral font-bold tracking-widest text-sm">FLIGHT · 机票</div>
+        <h2 class="font-black mt-2" style="font-size:clamp(32px,4.5vw,56px)">推荐航班</h2>
+      </div>
+      <div class="text-muted text-base md:text-lg max-w-md">基于 7.10 下午起飞、7.12 下午返航筛选。最优性价比组合往返合计 <b class="text-foreground">¥1800</b>。</div>
+    </div>
+
+    <!-- 最优组合 -->
+    <div class="rounded-3xl overflow-hidden mb-8 border-2 border-coral relative" style="background:linear-gradient(135deg,#FFF5F1 0%,#FFFFFF 60%)">
+      <div class="absolute top-5 right-5 px-3 py-1 rounded-full bg-coral text-white text-xs font-bold tracking-wider">最优组合 BEST</div>
+      <div class="p-6 md:p-8 grid md:grid-cols-[1fr_auto_1fr_auto] gap-6 md:gap-8 items-center">
+        <div>
+          <div class="text-xs text-muted">去程 · 07.10</div>
+          <div class="font-mono text-xl md:text-2xl font-bold mt-1">9C 8955</div>
+          <div class="text-muted text-sm mb-3">春秋航空</div>
+          <div class="flex items-baseline gap-3">
+            <div class="text-3xl md:text-4xl font-black">21:40</div>
+            <i data-lucide="arrow-right" class="w-5 h-5 text-coral"></i>
+            <div class="text-3xl md:text-4xl font-black">00:15<span class="text-base align-top text-muted">+1</span></div>
+          </div>
+          <div class="text-muted text-sm mt-2">SHA 虹桥 → SZX 宝安 · 155 min</div>
+        </div>
+        <div class="hidden md:block w-px h-24 bg-border"></div>
+        <div>
+          <div class="text-xs text-muted">返程 · 07.12</div>
+          <div class="font-mono text-xl md:text-2xl font-bold mt-1">9C 8950</div>
+          <div class="text-muted text-sm mb-3">春秋航空</div>
+          <div class="flex items-baseline gap-3">
+            <div class="text-3xl md:text-4xl font-black">20:50</div>
+            <i data-lucide="arrow-right" class="w-5 h-5 text-coral"></i>
+            <div class="text-3xl md:text-4xl font-black">23:25</div>
+          </div>
+          <div class="text-muted text-sm mt-2">SZX 宝安 → SHA 浦东 · 155 min</div>
+        </div>
+        <div class="md:border-l md:border-border md:pl-8">
+          <div class="text-xs text-muted">往返合计</div>
+          <div class="text-5xl md:text-6xl font-black text-coral leading-none mt-2">¥1800</div>
+          <div class="text-muted text-sm mt-2">夜航出发，不耽误白天行程</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 航班表 -->
+    <div class="grid lg:grid-cols-2 gap-6 md:gap-8">
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <i data-lucide="plane-takeoff" class="w-5 h-5 text-primary"></i>
+          <h3 class="text-xl md:text-2xl font-bold">去程 · 07.10 下午起飞</h3>
+        </div>
+        <div id="flightOutbound" class="space-y-3"></div>
+      </div>
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <i data-lucide="plane-landing" class="w-5 h-5 text-primary"></i>
+          <h3 class="text-xl md:text-2xl font-bold">返程 · 07.12 下午起飞</h3>
+        </div>
+        <div id="flightReturn" class="space-y-3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EAT -->
+  <section id="eat" class="px-6 md:px-12 py-14 md:py-20 reveal">
+    <div class="flex items-end justify-between flex-wrap gap-4 mb-8 md:mb-10">
+      <div>
+        <div class="text-coral font-bold tracking-widest text-sm">EAT · 美食</div>
+        <h2 class="font-black mt-2" style="font-size:clamp(32px,4.5vw,56px)">六家必吃</h2>
+      </div>
+      <div class="text-muted text-base md:text-lg max-w-md">从蛇口到壹方城，从大仟里到海雅缤纷城——深圳的烟火气，藏在购物中心和老街区里。</div>
+    </div>
+    <div id="eatGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5"></div>
+  </section>
+
+  <!-- HIKE TABS -->
+  <section id="hike" class="px-6 md:px-12 py-14 md:py-20 reveal">
+    <div class="flex items-end justify-between flex-wrap gap-4 mb-8 md:mb-10">
+      <div>
+        <div class="text-coral font-bold tracking-widest text-sm">HIKE · 山海三选一</div>
+        <h2 class="font-black mt-2" style="font-size:clamp(32px,4.5vw,56px)">山海体验</h2>
+      </div>
+      <div class="text-muted text-base md:text-lg max-w-md">07.11 全天约 6 小时。根据体力、心情、天气，三条路线任选其一。</div>
+    </div>
+
+    <!-- Tab Buttons -->
+    <div id="hikeTabs" class="flex flex-wrap gap-2 md:gap-3 mb-6"></div>
+
+    <!-- Tab Panel -->
+    <div id="hikePanel" class="rounded-3xl overflow-hidden bg-card border border-border"></div>
+  </section>
+
+  <!-- FUN -->
+  <section id="fun" class="px-6 md:px-12 py-14 md:py-20 reveal">
+    <div class="flex items-end justify-between flex-wrap gap-4 mb-8 md:mb-10">
+      <div>
+        <div class="text-coral font-bold tracking-widest text-sm">FUN · 7.11 夜场</div>
+        <h2 class="font-black mt-2" style="font-size:clamp(32px,4.5vw,56px)">夜间四选</h2>
+      </div>
+      <div class="text-muted text-base md:text-lg max-w-md">爬完山，是燥起来还是松下来？</div>
+    </div>
+    <div id="funGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5"></div>
+  </section>
+
+  <!-- STAY -->
+  <section id="stay" class="px-6 md:px-12 py-14 md:py-20 reveal">
+    <div class="rounded-3xl p-8 md:p-12 border border-border" style="background:linear-gradient(135deg,#F0FBF7 0%,#F5F9FC 100%)">
+      <div class="grid md:grid-cols-[1.2fr_1fr] gap-8 md:gap-12 items-center">
+        <div>
+          <div class="text-coral font-bold tracking-widest text-sm">STAY · 住宿</div>
+          <h2 class="font-black mt-2 mb-4" style="font-size:clamp(32px,4.5vw,56px)">落脚宝中</h2>
+          <p class="text-base md:text-xl text-muted leading-relaxed">
+            选址 <b class="text-foreground">宝安中心区</b>。北邻机场，南近海岸，
+            打车 / 地铁 11 号线直达机场约 <b class="text-foreground">30 分钟</b>，
+            周边壹方城、海雅缤纷城商圈步行可达，吃喝玩乐与赶飞机皆宜。
+          </p>
+          <div class="mt-6 grid grid-cols-3 gap-3 md:gap-4">
+            <div class="rounded-2xl bg-white border border-border p-4">
+              <i data-lucide="plane" class="w-5 h-5 text-primary mb-2"></i>
+              <div class="text-2xl md:text-3xl font-black">30<span class="text-base text-muted">min</span></div>
+              <div class="text-xs text-muted mt-1">到 SZX 机场</div>
+            </div>
+            <div class="rounded-2xl bg-white border border-border p-4">
+              <i data-lucide="train-front" class="w-5 h-5 text-accent mb-2"></i>
+              <div class="text-2xl md:text-3xl font-black">11<span class="text-base text-muted">号</span></div>
+              <div class="text-xs text-muted mt-1">地铁直达</div>
+            </div>
+            <div class="rounded-2xl bg-white border border-border p-4">
+              <i data-lucide="shopping-bag" class="w-5 h-5 text-coral mb-2"></i>
+              <div class="text-2xl md:text-3xl font-black">2<span class="text-base text-muted">个</span></div>
+              <div class="text-xs text-muted mt-1">购物中心</div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="aspect-[4/5] rounded-3xl overflow-hidden bg-card relative">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="text-center">
+                <div class="text-6xl md:text-7xl font-black text-primary">宝中</div>
+                <div class="text-muted mt-2">Bao'an Center</div>
+              </div>
+            </div>
+            <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 text-xs font-bold">📍 推荐区域</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOTEL CARDS -->
+      <div class="mt-10 md:mt-14">
+        <div class="flex items-end justify-between flex-wrap gap-3 mb-6">
+          <div>
+            <div class="text-coral font-bold tracking-widest text-xs">HOTELS · 酒店推荐</div>
+            <h3 class="font-black mt-1" style="font-size:clamp(22px,2.6vw,32px)">500 元以内 · 6 家精选</h3>
+          </div>
+          <div class="text-xs md:text-sm text-muted">距离均以 <b class="text-foreground">壹方城</b> 为锚点</div>
+        </div>
+
+        <div id="hotelGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="px-6 md:px-12 py-10 border-t border-border">
+    <div class="flex flex-wrap items-center justify-between gap-4 text-muted text-sm">
+      <div class="flex items-center gap-2 font-bold text-foreground">
+        <i data-lucide="plane" class="w-4 h-4"></i>
+        SHA · SZX Travel Guide 2026
+      </div>
+      <div>愿你这趟出行，山是山，海是海，宵夜是宵夜。</div>
+    </div>
+  </footer>
+
+</div>
+<!-- /FILE:index.html -->
+
+<style>
+/* ===== STYLE ===== */
+/* FILE:style.css */
+html{scroll-behavior:smooth}
+body{-webkit-font-smoothing:antialiased}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.flight-row{display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;padding:1rem 1.25rem;border-radius:1rem;background:#F5F9FC;border:1px solid #E3ECF3;transition:transform .25s ease, box-shadow .25s ease}
+.flight-row:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px rgba(30,136,229,.25);border-color:#1E88E5}
+.flight-row .times{font-weight:800;font-size:1.25rem;letter-spacing:-.01em}
+.flight-row .price{font-weight:900;font-size:1.5rem;color:#FF7A59;font-family:'JetBrains Mono',monospace}
+.flight-row .meta{color:#6B7B8C;font-size:.85rem;margin-top:2px}
+.flight-row .code{font-family:'JetBrains Mono',monospace;font-weight:700}
+.eat-card{position:relative;border-radius:1.25rem;background:#F5F9FC;border:1px solid #E3ECF3;padding:1.5rem;transition:all .3s ease;overflow:hidden}
+.eat-card:hover{transform:translateY(-4px);border-color:#2ECEA7;box-shadow:0 16px 40px -16px rgba(46,206,167,.4)}
+.eat-card .num{position:absolute;top:0;right:1.25rem;font-size:5rem;font-weight:900;color:#E3ECF3;line-height:1;font-family:'JetBrains Mono',monospace}
+.fun-card{border-radius:1.25rem;padding:1.5rem;border:1px solid #E3ECF3;background:#fff;transition:all .3s ease;display:flex;flex-direction:column;gap:.75rem;min-height:180px}
+.fun-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px -16px rgba(15,36,54,.2)}
+.hotel-card{position:relative;border-radius:1.25rem;padding:1.25rem 1.25rem 1.1rem;border:1px solid #E3ECF3;background:#fff;transition:all .3s ease;display:flex;flex-direction:column}
+.hotel-card:hover{transform:translateY(-4px);border-color:#1E88E5;box-shadow:0 16px 40px -16px rgba(30,136,229,.3)}
+.hike-tab{padding:.85rem 1.5rem;border-radius:9999px;font-weight:700;font-size:1rem;border:2px solid #E3ECF3;background:#fff;color:#0F2436;cursor:pointer;transition:all .25s ease;display:flex;align-items:center;gap:.5rem}
+.hike-tab:hover{border-color:#1E88E5;color:#1E88E5}
+.hike-tab.active{background:#0F2436;border-color:#0F2436;color:#fff}
+.hike-tab.active .dot{background:#2ECEA7}
+.hike-tab .dot{width:8px;height:8px;border-radius:99px;background:#CBD8E2}
+.hike-panel-fade{animation:fadeIn .4s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* /FILE:style.css */
+</style>
+
+<script>
+/* ===== DATA ===== */
+// FILE:data.js
+window.appData = {
+  outbound: [
+    {code:'9C 8955', airline:'春秋航空', dep:'21:40', arr:'00:15+1', price:860, dur:155, best:true},
+    {code:'9C 8949', airline:'春秋航空', dep:'17:20', arr:'19:45', price:1000, dur:145},
+    {code:'MU 5357', airline:'东方航空', dep:'20:30', arr:'23:00', price:1140, dur:150},
+    {code:'ZH 9504', airline:'深圳航空', dep:'15:35', arr:'18:05', price:1830, dur:150},
+    {code:'ZH 9506', airline:'深圳航空', dep:'16:35', arr:'19:10', price:1830, dur:155}
+  ],
+  ret: [
+    {code:'9C 8950', airline:'春秋航空', dep:'20:50', arr:'23:25', price:940, dur:155, best:true},
+    {code:'9C 8882', airline:'春秋航空', dep:'14:15', arr:'16:30', price:1010, dur:135},
+    {code:'9C 8776', airline:'春秋航空', dep:'17:50', arr:'20:15', price:1080, dur:145},
+    {code:'MU 5344', airline:'东方航空', dep:'14:30', arr:'17:10', price:1140, dur:160},
+    {code:'MU 5348', airline:'东方航空', dep:'15:30', arr:'17:45', price:1140, dur:135}
+  ],
+  eats: [
+    {name:'益阳麻辣烫', area:'蛇口', tag:'湘味·热辣', desc:'下飞机第一顿，麻辣鲜香唤醒味蕾。', icon:'flame'},
+    {name:'天宝兄弟', area:'壹方城', tag:'湘菜·鲜辣', desc:'新派湘菜热门榜第1，招牌口味虾 / 罗小宝，鲜辣不麻。人均¥170-230。', icon:'utensils-crossed'},
+    {name:'文记虾一跳', area:'海雅缤纷城', tag:'潮汕·鲜活', desc:'活虾现做，蘸点芥末超有戏。', icon:'shell'},
+    {name:'大鸽饭', area:'大仟里', tag:'粤式·汤鸽', desc:'乳鸽配煲仔饭，吃了能下山。', icon:'drumstick'},
+    {name:'八合里 / 巴奴', area:'宝中', tag:'火锅·二选一', desc:'潮汕牛肉 or 毛肚招牌，看心情。', icon:'soup'},
+    {name:'胖明螺蛳粉', area:'壹方城', tag:'夜宵·灵魂', desc:'演出散场的最佳归宿。', icon:'noodles'}
+  ],
+  hikes: [
+    {
+      key:'wt', name:'梧桐山', sub:'Wutong Mountain',
+      tag:'轻松版', diff:'★★☆☆☆', time:'4-6h', dist:'8 km',
+      img:'https://venus-vedas-1258344701.cos-internal.ap-guangzhou.tencentcos.cn//formal/20260629/vedas-formal-pod-20260629123627-41161e/bec25f36-9ad2-4795-8501-796c15ed42a8-v1.jpg',
+      desc:'深圳第一高峰，全程以石阶为主，地铁可达，山脚邻近弘法寺。云海与好汉坡是经典名场面。',
+      hl:['交通便利，凯旋门入口直接到','以楼梯为主，无需手脚并用','可顺路打卡弘法寺','晴天可远眺香港 / 大鹏湾'],
+      tip:'建议早上 7 点前上山避开人流和高温。'
+    },
+    {
+      key:'dxc', name:'东西涌', sub:'Dong-Xi Chong Coast',
+      tag:'硬核版', diff:'★★★★☆', time:'5-7h', dist:'10 km',
+      img:'https://venus-vedas-1258344701.cos-internal.ap-guangzhou.tencentcos.cn//formal/20260629/vedas-formal-pod-20260629123627-41161e/3b3a4306-e75e-4e1c-9646-c2e92a2e439d-v1.jpg',
+      desc:'号称"深圳最美海岸线"。一边礁石一边浪，部分路段需手脚并用攀爬，结束就跳进海里。',
+      hl:['全程沿海，蓝得心碎','部分路段需要手脚并用','可下海游泳/玩水','大鹏新区·适合越野党'],
+      tip:'必备：手套、防滑鞋、备用干衣，避开涨潮时段。'
+    },
+    {
+      key:'mlh', name:'麦理浩径', sub:'MacLehose Trail · HK',
+      tag:'神级版', diff:'★★★★★', time:'6-8h', dist:'10-12 km',
+      img:'https://venus-vedas-1258344701.cos-internal.ap-guangzhou.tencentcos.cn//formal/20260629/vedas-formal-pod-20260629123627-41161e/ad1af020-6c37-4140-862c-555e2210e4f6-v1.jpg',
+      desc:'香港西贡，亚洲最美徒步路线 TOP10。麦二段一次集齐六角岩柱、东坝、白沙、咸田湾三大神级沙滩。',
+      hl:['爬山 + 海滩二合一','六角岩柱地质奇观','三大神级白沙湾','深圳过关 → 西贡西湾亭'],
+      tip:'需要港澳通行证；当天往返务必早出发，建议 7 点前过关。'
+    }
+  ],
+  fun: [
+    {name:'汪峰演唱会', sub:'体育中心 · 燥起来', desc:'摇滚老炮的现场，副歌跟着喊就对了。', icon:'mic-vocal', color:'#FF7A59'},
+    {name:'壹方城脱口秀', sub:'宝中 · 笑到岔气', desc:'看完明天爬山时膝盖还在发软。', icon:'laugh', color:'#FFC857'},
+    {name:'电影院', sub:'《阿嬷的情书》等', desc:'《火遮眼》《抓特务》《四渡》四选一。', icon:'film', color:'#1E88E5'},
+    {name:'金色印象', sub:'足疗按摩 · 回血', desc:'徒步腿酸救星，按完直接进入深度睡眠。', icon:'sparkles', color:'#2ECEA7'}
+  ],
+  hotels: [
+    {name:'贝纳德酒店', price:'¥272 起', rating:'9.0+', ratingMax:'/10', dist:'700 m', features:['小度 AI 语音', '智能马桶', '科技感客房'], badge:'性价比首选', badgeColor:'accent', icon:'cpu'},
+    {name:'CitiGO 欢阁臻选', price:'¥323 起', rating:'4.8', ratingMax:'/5', dist:'300 m', features:['健身房', '社交酒吧', '设计感空间'], badge:'品质首选', badgeColor:'coral', icon:'martini'},
+    {name:'LIA 力亚酒店', price:'¥300-450', rating:'9.3', ratingMax:'/10', dist:'600 m', features:['巨幕投影', '浴缸', '影音客房'], badge:null, icon:'tv'},
+    {name:'维也纳酒店 (万达店)', price:'¥200-430', rating:'9.3', ratingMax:'/10', dist:'2 km', features:['健身房', '影音房', '商务连锁'], badge:null, icon:'building-2'},
+    {name:'亚朵酒店 (宝中店)', price:'≈ ¥500', rating:'4.6', ratingMax:'/5', dist:'1.1 km', features:['书吧', '高品质床品', '安静舒适'], badge:'品质首选', badgeColor:'coral', icon:'book-open'},
+    {name:'汉庭酒店 (机场店)', price:'¥180-350', rating:'4.5', ratingMax:'/5', dist:'近机场', features:['免费送机', '经济实惠', '赶早班机首选'], badge:'性价比首选', badgeColor:'accent', icon:'plane-takeoff'}
+  ],
+  images: {
+    hero: 'https://venus-vedas-1258344701.cos-internal.ap-guangzhou.tencentcos.cn//formal/20260629/vedas-formal-pod-20260629123627-41161e/21bc84d9-38a1-4d4f-b65f-91393c7df48d-v1.jpg'
+  }
+};
+// /FILE:data.js
+</script>
+
+<script>
+/* ===== SCRIPT ===== */
+
+// FILE:utils.js
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const el = (html) => { const t=document.createElement('template'); t.innerHTML=html.trim(); return t.content.firstElementChild; };
+// /FILE:utils.js
+
+// FILE:flights.js
+function renderFlights(){
+  const make = (f) => `
+    <div class="flight-row ${f.best?'!border-coral !bg-white':''}">
+      <div>
+        <div class="code text-base">${f.code}</div>
+        <div class="meta">${f.airline}</div>
+      </div>
+      <div>
+        <div class="times"><span>${f.dep}</span> <span class="text-muted px-1">→</span> <span>${f.arr}</span></div>
+        <div class="meta">${f.dur} min ${f.best?'<span class="text-coral font-bold">· 最优</span>':''}</div>
+      </div>
+      <div class="price">¥${f.price}</div>
+    </div>`;
+  $('#flightOutbound').innerHTML = appData.outbound.map(make).join('');
+  $('#flightReturn').innerHTML = appData.ret.map(make).join('');
+}
+// /FILE:flights.js
+
+// FILE:eats.js
+function renderEats(){
+  $('#eatGrid').innerHTML = appData.eats.map((e,i)=>`
+    <div class="eat-card">
+      <div class="num">${String(i+1).padStart(2,'0')}</div>
+      <div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-3">
+        <i data-lucide="${e.icon}" class="w-5 h-5"></i>
+      </div>
+      <div class="text-xs text-coral font-bold tracking-wider mb-1">${e.tag}</div>
+      <div class="text-xl md:text-2xl font-bold mb-1">${e.name}</div>
+      <div class="text-muted text-sm flex items-center gap-1 mb-2"><i data-lucide="map-pin" class="w-3.5 h-3.5"></i>${e.area}</div>
+      <div class="text-foreground/80 text-sm leading-relaxed">${e.desc}</div>
+    </div>
+  `).join('');
+}
+// /FILE:eats.js
+
+// FILE:tabs.js
+function renderHikes(){
+  const tabs = $('#hikeTabs');
+  tabs.innerHTML = appData.hikes.map((h,i)=>`
+    <button class="hike-tab ${i===0?'active':''}" data-key="${h.key}">
+      <span class="dot"></span>${h.name}
+      <span class="text-xs opacity-70 ml-1">${h.tag}</span>
+    </button>`).join('');
+
+  const renderPanel = (key) => {
+    const h = appData.hikes.find(x=>x.key===key);
+    const panel = $('#hikePanel');
+    panel.innerHTML = `
+      <div class="grid md:grid-cols-2 hike-panel-fade">
+        <div class="relative min-h-[280px] md:min-h-[460px]">
+          <img src="${h.img}" alt="${h.name}" class="absolute inset-0 w-full h-full object-cover"/>
+          <div class="absolute inset-0" style="background:linear-gradient(135deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.55) 100%)"></div>
+          <div class="absolute bottom-5 left-5 text-white">
+            <div class="text-xs tracking-widest opacity-80">${h.sub.toUpperCase()}</div>
+            <div class="text-3xl md:text-5xl font-black">${h.name}</div>
+          </div>
+          <div class="absolute top-5 right-5 px-3 py-1 rounded-full bg-white/90 text-xs font-bold">${h.tag}</div>
+        </div>
+        <div class="p-6 md:p-8">
+          <div class="grid grid-cols-3 gap-3 mb-5">
+            <div class="rounded-xl bg-white border border-border p-3">
+              <div class="text-xs text-muted">难度</div>
+              <div class="font-bold text-coral mt-1">${h.diff}</div>
+            </div>
+            <div class="rounded-xl bg-white border border-border p-3">
+              <div class="text-xs text-muted">时长</div>
+              <div class="font-bold mt-1">${h.time}</div>
+            </div>
+            <div class="rounded-xl bg-white border border-border p-3">
+              <div class="text-xs text-muted">距离</div>
+              <div class="font-bold mt-1">${h.dist}</div>
+            </div>
+          </div>
+          <p class="text-base md:text-lg leading-relaxed mb-5">${h.desc}</p>
+          <ul class="space-y-2 mb-5">
+            ${h.hl.map(t=>`<li class="flex items-start gap-2 text-foreground/85"><i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i><span>${t}</span></li>`).join('')}
+          </ul>
+          <div class="rounded-xl bg-sun/20 border border-sun/40 p-4 flex gap-3">
+            <i data-lucide="lightbulb" class="w-5 h-5 text-coral shrink-0 mt-0.5"></i>
+            <div class="text-sm leading-relaxed"><b>小贴士：</b>${h.tip}</div>
+          </div>
+        </div>
+      </div>`;
+    lucide.createIcons();
+  };
+
+  tabs.addEventListener('click', (e)=>{
+    const btn = e.target.closest('.hike-tab'); if(!btn) return;
+    $$('.hike-tab',tabs).forEach(b=>b.classList.toggle('active', b===btn));
+    renderPanel(btn.dataset.key);
+  });
+  renderPanel(appData.hikes[0].key);
+}
+// /FILE:tabs.js
+
+// FILE:fun.js
+function renderFun(){
+  $('#funGrid').innerHTML = appData.fun.map(f=>`
+    <div class="fun-card">
+      <div class="w-12 h-12 rounded-2xl flex items-center justify-center" style="background:${f.color}1A;color:${f.color}">
+        <i data-lucide="${f.icon}" class="w-6 h-6"></i>
+      </div>
+      <div>
+        <div class="text-xl md:text-2xl font-bold">${f.name}</div>
+        <div class="text-muted text-sm mt-0.5">${f.sub}</div>
+      </div>
+      <div class="text-foreground/80 text-sm leading-relaxed mt-auto">${f.desc}</div>
+    </div>`).join('');
+}
+// /FILE:fun.js
+
+// FILE:hotels.js
+function renderHotels(){
+  const badgeStyle = (c)=> c==='coral'
+    ? 'background:#FF7A59;color:#fff'
+    : 'background:#2ECEA7;color:#fff';
+  $('#hotelGrid').innerHTML = appData.hotels.map(h=>`
+    <div class="hotel-card group">
+      ${h.badge ? `<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[10px] font-black tracking-wide" style="${badgeStyle(h.badgeColor)}">${h.badge}</div>`:''}
+      <div class="flex items-start gap-3">
+        <div class="w-11 h-11 rounded-xl flex items-center justify-center bg-primary/10 text-primary shrink-0">
+          <i data-lucide="${h.icon}" class="w-5 h-5"></i>
+        </div>
+        <div class="min-w-0 flex-1">
+          <div class="text-lg font-black leading-tight">${h.name}</div>
+          <div class="flex items-center gap-1 mt-1 text-xs text-muted">
+            <i data-lucide="map-pin" class="w-3 h-3"></i>
+            <span>距壹方城 <b class="text-foreground">${h.dist}</b></span>
+          </div>
+        </div>
+      </div>
+      <div class="mt-4 flex items-end justify-between gap-3">
+        <div>
+          <div class="text-[10px] tracking-widest text-muted font-bold">PRICE</div>
+          <div class="text-xl md:text-2xl font-black text-coral leading-none mt-1">${h.price}</div>
+        </div>
+        <div class="text-right">
+          <div class="text-[10px] tracking-widest text-muted font-bold">RATING</div>
+          <div class="mt-1 leading-none">
+            <span class="text-xl md:text-2xl font-black text-foreground">${h.rating}</span>
+            <span class="text-xs text-muted font-bold">${h.ratingMax}</span>
+          </div>
+        </div>
+      </div>
+      <div class="mt-4 pt-4 border-t border-border flex flex-wrap gap-1.5">
+        ${h.features.map(f=>`<span class="text-[11px] px-2 py-1 rounded-full bg-card text-foreground/80 font-semibold">${f}</span>`).join('')}
+      </div>
+    </div>`).join('');
+}
+// /FILE:hotels.js
+
+// FILE:reveal.js
+function initReveal(){
+  const io = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.05, rootMargin:'0px 0px -5% 0px'});
+  $$('.reveal').forEach(n=>io.observe(n));
+  // 兜底：3s 后仍未触发的元素强制显示，避免静态截图/无滚动场景下空白
+  setTimeout(()=>$$('.reveal').forEach(n=>n.classList.add('in')), 2500);
+}
+// /FILE:reveal.js
+
+// FILE:main.js
+document.addEventListener('DOMContentLoaded', ()=>{
+  $('#heroImg').src = appData.images.hero;
+  renderFlights();
+  renderEats();
+  renderHikes();
+  renderFun();
+  renderHotels();
+  initReveal();
+  lucide.createIcons();
+});
+// /FILE:main.js
+</script>
+
+</body>
+</html>
